@@ -1,0 +1,12 @@
+# Copy this file to inputs/network-profile.yaml and fill in the values locally.
+
+isp_name: ""
+package_name: ""
+promised_download_mbps:
+promised_upload_mbps:
+country: ""
+city_or_region: ""
+connection_type: ""
+primary_device_type: ""
+router_or_modem_model: ""
+service_notes: ""

@@ -1,0 +1,15 @@
+# User-specific runtime inputs
+inputs/network-profile.yaml
+inputs/symptoms.md
+inputs/*.png
+inputs/*.jpg
+inputs/*.jpeg
+inputs/*.webp
+
+# Generated diagnostic runs
+sessions/
+
+# Editor and OS noise
+.vscode/
+Thumbs.db
+.DS_Store
